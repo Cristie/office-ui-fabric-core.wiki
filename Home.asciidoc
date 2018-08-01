@@ -2,5 +2,4 @@ Welcome to the https://github.com/Cristie/office-ui-fabric-core[office-ui-fabric
 
 https://masterpiececreations.sharepoint.com/[Office & Office 365]
 
-
-(c) 2018 Masterpiece Creations By Cristie & Company. All Rights Reserved.
+Copyright(c)2018 Masterpiece Creations By Cristie & Company. All Rights Reserved.
